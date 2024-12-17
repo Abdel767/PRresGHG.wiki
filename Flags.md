@@ -17,3 +17,4 @@ In cases where duplicates have different flags, the aggregated value will have t
 |>RL           |Measured concentration|      |
 | Holding time violation|Measured concentration| H |
 |Shipping issue|Measured concentration| S |
+|Relative percent difference among duplicates exceeds criteria|Mean measured concentration|R|
